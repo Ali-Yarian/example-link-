@@ -1,0 +1,60 @@
+body{
+    background-color: #88d498;
+}
+ul li{
+    display: inline-block;
+    margin: 10px;
+    width: 50px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #1a936f ;
+    color: white;
+  
+}
+ul :hover{
+   
+    background-color: #f3e9d2;
+    color: #1a936f;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+hr{
+    color: white;
+     height: 3px;
+     background-color: white;
+     border-radius: 10px;
+}
+#p1{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+   
+}
+#num1{
+    width: 100%;
+ border-radius: 20px;
+    background-color:#f3e9d2 ;
+    text-align: center;
+
+}
+img{
+    border-radius: 15px;
+}
+nav{
+    position: fixed;
+    top: 5px;
+}
+div{
+  width: 500px;
+  height: 500px;
+border-radius: 30% 0px 0px 30%;
+position: absolute;
+right: 0px;
+top: 150px;
+background-color: #f3e9d2;
+
+}
